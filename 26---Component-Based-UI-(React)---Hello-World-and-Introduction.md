@@ -7,6 +7,8 @@ ReactDOM.render(
 );
 ```
 
+
+
 ## Introducing JSX
 ```javascript
 const element = <h1>Hello, world!</h1>;
@@ -14,7 +16,7 @@ const element = <h1>Hello, world!</h1>;
 The variable 'element' contains neither a string nor HTML
 'element' contains JSX
 
-### Embedding Expressions in JSX
+#### Embedding Expressions in JSX
 One may reference a variable or call in JSX, using {}:
 ```javascript
 function formatName(user) {
@@ -37,7 +39,7 @@ ReactDOM.render(
   document.getElementById('root')
 );
 ```
-### Elements may be returned:
+#### Elements may be returned:
 ```javascript
 function getGreeting(user) {
   if (user) {
@@ -46,7 +48,7 @@ function getGreeting(user) {
   return <h1>Hello, Stranger.</h1>;
 }
 ```
-### Specifying Attributes and Children with JSX
+#### Specifying Attributes and Children with JSX
 Attributes:
 ```javascript
 const element = <div tabIndex="0"></div>;
@@ -62,13 +64,13 @@ const element = (
   </div>
 );
 ```
-### JSX Prevents Injection Attacks
+#### JSX Prevents Injection Attacks
 ```javascript
 const title = response.potentiallyMaliciousInput;
 // This is safe:
 const element = <h1>{title}</h1>;
 ```
-### JSX represents objects
+#### JSX represents objects
 The following two snippets are equivalent:
 ```javascript
 const element = (
@@ -95,12 +97,8 @@ const element = {
   }
 };
 ```
-## Rendering Elements
-
-## Sass Overview
 
 #### Sources
 * https://reactjs.org/docs/hello-world.html
 * https://reactjs.org/docs/introducing-jsx.html
-* https://reactjs.org/docs/rendering-elements.html
-* https://sass-lang.com/
+
