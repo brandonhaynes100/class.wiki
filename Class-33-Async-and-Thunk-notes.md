@@ -1,0 +1,3 @@
+- mockable.io
+- redux-thunk
+- video end: breakpoints using Chrome

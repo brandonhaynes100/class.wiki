@@ -1,2 +1,0 @@
-mockable.io
-redux-thunk
